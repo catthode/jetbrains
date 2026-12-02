@@ -1,5 +1,12 @@
 {
   "name": "JetBrains IDEs",
-  "icon": "fa-solid fa-code",
-  "description": "UI and editor theme for IntelliJ IDEA, PyCharm, WebStorm, and compatible IDEs."
+  "description": "Coordinated UI and syntax theme for IntelliJ-platform IDEs.",
+  "keywords": "jetbrains intellij idea pycharm webstorm goland rider android studio",
+  "icon": {
+    "glyph": "JB"
+  },
+  "install": {
+    "text": "Install the Catthode JAR from disk",
+    "copy": "Download dist/catthode-jetbrains-0.1.1.jar and install it from Settings → Plugins"
+  }
 }
